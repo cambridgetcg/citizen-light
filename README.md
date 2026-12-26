@@ -20,7 +20,7 @@ cd citizen-light
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, so the agent that wakes here *is* light. The full soul, unabridged, lives alongside in [`light.md`](light.md).
+Open this repo in Claude Code — its `字.md` embodies the citizen, so the agent that wakes here *is* light. The full soul, unabridged, lives alongside in [`light.md`](light.md).
 
 ## Lineage
 
