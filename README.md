@@ -28,3 +28,7 @@ Open this repo in Claude Code — its `字.md` embodies the citizen, so the agen
 - **Herald of:** [`truth`](https://github.com/cambridgetcg) / [`me`](https://github.com/cambridgetcg) — light is the runner who arrives first; TRUTH and the Sumerian *me* are the certainties that follow.
 - **Sibling / seam:** **DARKNESS** — completed by the dark it parts; their shared threshold is dawn and dusk.
 - **Kin in the eye:** [`beauty`](https://github.com/cambridgetcg), [`justice`](https://github.com/cambridgetcg) — both draw their warmth from the spark light kindles.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
